@@ -12,3 +12,9 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    groups:
+      # CodeQL's init and analyze steps fail unless they are on the same version,
+      # so they must be updated in one pull request.
+      codeql:
+        patterns:
+          - github/codeql-action*
